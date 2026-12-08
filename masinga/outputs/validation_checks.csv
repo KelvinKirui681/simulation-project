@@ -1,0 +1,11 @@
+check,published / expected,simulated,note
+"Annual generation, published range (2007-2008)",129 - 232 GWh,P5-P95: 93 - 298 GWh; mean 179,Calibrated: mean set to ~180 GWh (mid-range). Simulated spread is wider than the 2 published years.
+Mean generation (calibration target),~180 GWh (mid of range),179 GWh,Calibration
+Capacity factor,37% - 66% (129-232 GWh on 40 MW),51%,Consistent
+"Max reservoir level, 1-in-43-yr annual max",1058.22 m record (May 2024),1058.05 m,Calibrated via spillway coefficient
+Years with level above 1058 m,"2 of 43 yrs (2020, 2024) ~ 5%",2.4% of years,Independent check (approximate)
+Years reaching full supply (>=1056.5 m),"several (2018, 2020, 2024 ...)",8% of years,Plausible
+Minimum operating level,1037 m (plant trips),"min sim level 1036.50 m; shutdown 0.08 days/yr, 0.2% of years",Droughts (e.g. 2009 trip at 1035.5 m) are reproduced qualitatively; frequency unverified
+Max net head,49 m,49.5 m (full level - tailwater),By construction
+Peak plant output,40 MW,39.6 MW,Capped at 2 x 20 MW
+Independent water-balance error,0,"3.7e-07 m3 (max, one step)",Check

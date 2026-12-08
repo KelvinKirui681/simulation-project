@@ -1,0 +1,6 @@
+policy,mean_GWh_yr,P10_GWh_yr (firm),P90_GWh_yr,capacity_factor_%,spill_Mm3_yr,shutdown_days_yr,years_with_shutdown_%,mean_level_m,days_at_full_%,kWh_per_m3_turbined,dry_season_release_P5_m3s
+Greedy (run at capacity),123.199,59.369,205.259,35.160,6.425,222.758,99.300,1038.185,0.250,0.073,12.668
+Baseline rule curve,178.872,105.140,267.700,51.048,25.653,0.109,0.344,1047.868,1.139,0.099,25.404
+"Conservative (+3 m, floor 20)",185.554,115.325,264.231,52.955,63.186,0.000,0.000,1051.391,3.484,0.106,21.705
+Optimised: max energy (<=1 shutdown d/yr),187.661,113.387,272.607,53.556,55.990,0.000,0.000,1051.977,3.062,0.107,17.438
+Optimised: max firm (P10) energy,182.093,121.003,240.704,51.967,127.018,0.000,0.000,1052.870,7.965,0.109,24.271

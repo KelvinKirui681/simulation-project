@@ -1,0 +1,15 @@
+{
+ "OPT": {
+  "shift": 3.0,
+  "width": 6.0,
+  "q_floor": 10.0
+ },
+ "FIRM": {
+  "shift": 4.0,
+  "width": 14.0,
+  "q_floor": 10.0
+ },
+ "rep_trace": 103,
+ "q_mean": 61.0888671875,
+ "spill_coef": 106.90357303999454
+}

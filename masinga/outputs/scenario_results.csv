@@ -1,0 +1,9 @@
+policy,scenario,mean_GWh_yrs6-9,worst_year_GWh_mean,shutdown_days_yrs6-9,P(any shutdown)_%,min_level_m (median trace),min_level_m (5th pct trace),max_level_m (95th pct trace),spill_Mm3_yrs6-9
+Baseline rule curve,Reference,178.799,131.164,0.840,1.000,1042.524,1039.910,1058.329,78.244
+Baseline rule curve,Climate: inflow -20%,136.172,98.906,4.045,6.000,1041.382,1036.972,1056.669,11.820
+Baseline rule curve,3-year drought (yrs 6-8 at 55%),107.334,69.967,46.595,34.500,1039.139,1036.265,1056.492,10.059
+Baseline rule curve,Extreme wet year (yr 6 at 2.0x),218.331,151.905,0.000,0.000,1043.292,1040.668,1060.443,834.174
+Optimised: max energy (<=1 shutdown d/yr),Reference,187.774,139.334,0.000,0.000,1047.772,1046.804,1058.688,191.817
+Optimised: max energy (<=1 shutdown d/yr),Climate: inflow -20%,146.521,106.985,0.000,0.000,1047.221,1046.036,1057.865,42.819
+Optimised: max energy (<=1 shutdown d/yr),3-year drought (yrs 6-8 at 55%),116.785,77.776,0.000,0.000,1046.570,1044.276,1057.640,36.776
+Optimised: max energy (<=1 shutdown d/yr),Extreme wet year (yr 6 at 2.0x),219.967,157.730,0.000,0.000,1048.159,1047.114,1060.783,1156.807
