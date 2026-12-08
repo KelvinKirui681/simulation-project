@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large intermediate simulation outputs (regenerate with run_experiments.py)
+outputs/_*.npz
+outputs/_run_meta.json
+
+# Packaged downloads
+*.zip
+
+# Secrets
+.env
